@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+.venv/
+.streamlit/
+coffee_chat_history.csv
+
